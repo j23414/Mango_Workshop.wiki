@@ -5,5 +5,5 @@ This project combines gene expression data and biological pathway networks. A ne
 Mango is a powerful network analysis and visualization software tool developed at Iowa State University. We will use Mango for this project, to analyze some data downloaded from the Internet. You may download and install Mango to your own
 computers by following the following link and perform your project there. All major computer platforms are supported.
 
-[Download Mango](www.complex.iastate.edu/download/Mango)
+[Download Mango](http://www.complex.iastate.edu/download/Mango)
 
